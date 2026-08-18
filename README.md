@@ -104,6 +104,7 @@ revenue-cycle-performance-dashboard/
 ├── README.md
 ├── Revenue Cycle Performance Dashboard.twbx
 └── revenue-cycle-dashboard.png
+```
 
 ## Project Purpose
 
