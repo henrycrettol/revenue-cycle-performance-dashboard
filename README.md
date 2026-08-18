@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard analyzing healthcare revenue cycle performance from 2021–2025, with a focus on denial trends, operating margin, payer performance, claim denial causes, and payer mix.
 
-![Revenue Cycle Performance Dashboard](images:revenue-cycle-dashboard.png)
+![Revenue Cycle Performance Dashboard](revenue-cycle-dashboard.png)
 
 ## Project Overview
 
