@@ -30,23 +30,28 @@ The dashboard also includes a **≤5% denial-rate benchmark** to provide context
 ## Key Findings
 
 ### 1. Denial rates remain elevated
+
 The denial rate increased substantially from 2021 through 2024 before improving during 2025. Despite the recent decline, the rate remained **11.2% in 2025 Q4**, well above the ≤5% benchmark displayed in the dashboard.
 
 ### 2. Operating margin declined
+
 Operating margin fell considerably over the analysis period, reaching its lowest point in late 2024 before recovering to **2.5% in 2025 Q4**.
 
 ### 3. Medicare Advantage has the highest denial rate
-Among payer types, **Medicare Advantage had the highest denial rate at 17%**, followed by Medicaid at 14%.
+
+Among payer types, **Medicare Advantage had the highest denial rate at 17%**, followed by **Medicaid at 14%**.
 
 ### 4. Coding and authorization are major denial drivers
+
 The two largest causes of claim denials were:
 
-- Coding Errors — 28%
-- Authorization Issues — 24%
+- **Coding Errors — 28%**
+- **Authorization Issues — 24%**
 
 Together, these categories represent **52% of total denials**, suggesting that improvements in coding accuracy and authorization workflows could address a substantial portion of denial activity.
 
 ### 5. Payer mix shifted toward Medicare Advantage
+
 Medicare Advantage increased from **10% of payer mix in 2021 to 22% in 2025**, while Commercial decreased from **45% to 35%** over the same period.
 
 This shift is particularly notable because Medicare Advantage also had the highest payer-specific denial rate in the dataset.
@@ -74,15 +79,19 @@ Based on the dashboard findings, potential revenue cycle improvement priorities 
 4. **Track denial trends by payer and cause** to identify recurring issues and prioritize interventions.
 5. **Continue monitoring operating margin alongside denial performance** to evaluate the financial impact of revenue cycle improvements.
 
+## Data
+
+This project uses a **simulated healthcare revenue cycle dataset** created for portfolio and educational purposes. The data does not represent an actual healthcare organization and does not contain protected health information (PHI).
+
+The dataset includes quarterly performance measures from 2021–2025, including denial rates, operating margin, payer-specific denial rates, denial causes, and payer mix.
+
 ## Tools & Skills Demonstrated
 
 - Tableau
-- Data visualization
-- Dashboard design
-- KPI development
 - Healthcare revenue cycle analytics
-- Trend analysis
-- Payer analysis
+- Data visualization and dashboard design
+- KPI development
+- Trend and payer analysis
 - Data storytelling
 - Business intelligence
 - Healthcare financial performance analysis
@@ -93,9 +102,5 @@ Based on the dashboard findings, potential revenue cycle improvement priorities 
 revenue-cycle-performance-dashboard/
 │
 ├── README.md
-├── tableau/
-│   └── Revenue Cycle Performance Dashboard.twbx
-├── data/
-│   └── [project data files]
-└── images/
-    └── revenue-cycle-dashboard.png
+├── Revenue Cycle Performance Dashboard.twbx
+└── revenue-cycle-dashboard.png
