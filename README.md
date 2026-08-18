@@ -104,3 +104,7 @@ revenue-cycle-performance-dashboard/
 ├── README.md
 ├── Revenue Cycle Performance Dashboard.twbx
 └── revenue-cycle-dashboard.png
+
+## Project Purpose
+
+This project was developed as a healthcare analytics portfolio project to demonstrate the use of Tableau for translating revenue cycle data into actionable operational and financial insights.
